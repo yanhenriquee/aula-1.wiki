@@ -1,4 +1,4 @@
-
+1.
 public class Solucao1a {
     public static void main(String[] args) {
         String palavra1 = "timao";
@@ -9,6 +9,8 @@ public class Solucao1a {
     }
 }
 
+
+2.
 public class Solucao1b {
     public static void main(String[] args) {
         int numero = 12; // Exemplo de número digitado
@@ -17,6 +19,8 @@ public class Solucao1b {
     }
 }
 
+
+3.
 public class Solucao1c {
     public static void main(String[] args) {
         int dia = 28;   // Exemplo de dia
@@ -27,6 +31,8 @@ public class Solucao1c {
     }
 }
 
+
+4.
 public class Solucao1d {
     public static void main(String[] args) {
         double peso = 80.3; // Exemplo de peso digitado
@@ -35,6 +41,8 @@ public class Solucao1d {
     }
 }
 
+
+5.
 public class Solucao1e {
     public static void main(String[] args) {
         char[] caracteres = {'v', 'a', 'i', ' ', 'c', 'o', 'r', 'i', 'n', 't', 'i','a', 'n', 's'};
@@ -48,6 +56,8 @@ public class Solucao1e {
     }
 }
 
+
+6.
 public class Solucao1f {
     public static void main(String[] args) {
         char milhar = '1';  // Exemplo de milhar
