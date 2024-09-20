@@ -9,8 +9,6 @@ public class Solucao1a {
     }
 }
 
-
-2.
 public class Solucao1b {
     public static void main(String[] args) {
         int numero = 12; // Exemplo de número digitado
