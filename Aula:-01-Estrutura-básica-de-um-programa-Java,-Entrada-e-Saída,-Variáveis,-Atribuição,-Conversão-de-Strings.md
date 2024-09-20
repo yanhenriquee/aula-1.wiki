@@ -23,7 +23,7 @@ public class Solucao1c {
         int mes = 01;   // Exemplo de mês
         int ano = 2003; // Exemplo de ano
 
-        System.out.println(dia + "/" + mes + "/" + ano);
+        System.out.println(dia + "28" + mes + "01" + ano "2003");
     }
 }
 
